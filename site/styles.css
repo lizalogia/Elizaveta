@@ -776,12 +776,19 @@ html.js .reveal.is-visible { opacity: 1; transform: translateY(0); }
 .brandmark-logo--instadium,
 .brandmark-logo--komandy { --logo-h: 20px; }
 .brandmark-logo--musicbox { --logo-h: 18.5px; }
+/* TopHit — однострочный вордмарк с выносными элементами (p, h, t) */
+.brandmark-logo--tophit { --logo-h: 13.5px; }
+/* Fashion TV — знак-бриллиант слева, слово справа; высоту задаёт знак */
+.brandmark-logo--fashiontv { --logo-h: 18px; }
+/* РУ.ТВ Кидс — две строки букв */
+.brandmark-logo--rutvkids { --logo-h: 22px; }
 /* Три строки */
 .brandmark-logo--vkfest { --logo-h: 25px; }
 /* Сверхширокие лок-апы упираются в общий потолок ширины раньше, чем
    набирают высоту знака, — им потолок поднят индивидуально. */
 .brandmark-logo--neforbsy img { max-width: clamp(69px, 6.9vw, 90px); }
 .brandmark-logo--musicbox img { max-width: clamp(64px, 6.6vw, 87px); }
+.brandmark-logo--fashiontv img { max-width: clamp(72px, 7.4vw, 96px); }
 .brandmark-logo:hover img { opacity: 0.9; }
 
 /* ---------- Marquee ---------- */
@@ -2191,6 +2198,8 @@ html.js .project-card--case.reveal.is-visible {
   .marquee--clients .brandmark-row .brandmark:nth-child(5) { animation-delay: 0.63s; }
   .marquee--clients .brandmark-row .brandmark:nth-child(6) { animation-delay: 0.75s; }
   .marquee--clients .brandmark-row .brandmark:nth-child(7) { animation-delay: 0.87s; }
+  .marquee--clients .brandmark-row .brandmark:nth-child(8) { animation-delay: 0.99s; }
+  .marquee--clients .brandmark-row .brandmark:nth-child(9) { animation-delay: 1.11s; }
 }
 @keyframes logo-fade-in { from { opacity: 0; } to { opacity: 1; } }
 
