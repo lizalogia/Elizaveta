@@ -2479,3 +2479,129 @@ button:focus-visible {
   .hero__desc-body { font-size: 13.5px; }
   .hero__scroll { right: 56px; bottom: 84px; }
 }
+
+/* ---------- Прайс ---------- */
+.page-price { --cat-tint: 168, 128, 72; --cat-deep: 38, 30, 21; }
+.price {
+  padding: clamp(40px, 6vw, 56px) var(--pad-x) clamp(90px, 11vw, 130px);
+  background:
+    radial-gradient(120% 85% at 6% -8%, rgba(var(--cat-tint), 0.20), transparent 55%),
+    linear-gradient(155deg, #faf6ef 0%, #f3eddf 42%, #ecdfca 78%, #e6d5b9 100%);
+  color: var(--ink);
+}
+.price__block { max-width: 1100px; margin: 0 auto clamp(48px, 7vw, 72px); }
+.price__title {
+  font-family: 'Neutral Face', var(--font-display);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brown);
+  margin: 0 0 18px;
+}
+.price__note { font-size: 12.5px; line-height: 1.6; color: var(--taupe); margin: 0 0 16px; max-width: 640px; }
+.price-list + .price__note { margin-top: 16px; }
+.price__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(258px, 1fr));
+  gap: clamp(14px, 2vw, 22px);
+}
+.price-card {
+  display: flex;
+  flex-direction: column;
+  padding: 26px 24px 24px;
+  border-radius: var(--radius);
+  background: linear-gradient(160deg, #2f231e 0%, #1c1510 100%);
+  color: var(--cream-soft);
+}
+.price-card h3 {
+  font-family: 'Neutral Face', var(--font-display);
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0 0 10px;
+}
+.price-card__sum {
+  font-family: var(--font-display);
+  font-size: clamp(24px, 2.6vw, 28px);
+  margin: 0 0 18px;
+  color: #e8d9bf;
+}
+.price-card ul { list-style: none; margin: 0 0 18px; padding: 0; flex: 1; }
+.price-card li {
+  font-size: 12.5px;
+  line-height: 1.5;
+  padding: 7px 0;
+  border-top: 1px solid var(--line-on-dark);
+  color: rgba(243, 238, 230, 0.85);
+}
+.price-card__term { font-size: 11.5px; color: var(--taupe-soft); margin: 0 0 20px; }
+.price-card__btn {
+  align-self: flex-start;
+  display: inline-flex;
+  font-family: 'Golca', var(--font-display);
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--cream-soft);
+  text-decoration: none;
+  padding: 10px 20px;
+  border: 1px solid rgba(243, 238, 230, 0.32);
+  border-radius: 999px;
+  transition: background 0.35s ease, color 0.35s ease;
+}
+.price-card__btn:hover { background: var(--cream-soft); color: var(--brown-deep); }
+.price-list { margin: 0; border-top: 1px solid var(--line); }
+.price-list > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+  line-height: 1.45;
+}
+.price-list dt { margin: 0; color: var(--brown); }
+.price-list dd { margin: 0; white-space: nowrap; color: var(--brown-deep); font-weight: 500; }
+.price-terms {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px 36px;
+  margin-bottom: 20px;
+}
+.price-terms h3 {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--brown);
+  margin: 0 0 8px;
+}
+.price-terms p, .price-terms li { font-size: 12.5px; line-height: 1.6; color: var(--brown-mid); margin: 0; }
+.price-terms ul { margin: 0; padding-left: 16px; }
+.price__cta { text-align: center; }
+.price-card__btn--big {
+  align-self: center;
+  font-size: 12px;
+  padding: 13px 30px;
+  background: var(--brown-deep);
+  border-color: var(--brown-deep);
+}
+.price-card__btn--big:hover { background: var(--ember); border-color: var(--ember); color: var(--cream-soft); }
+@media (max-width: 520px) {
+  .price-list > div { flex-direction: column; gap: 2px; }
+  .price-list dd { white-space: normal; }
+}
+.contacts__price {
+  display: inline-block;
+  margin-left: 18px;
+  font-size: 12px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: rgba(243, 238, 230, 0.75);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.contacts__price:hover { color: var(--cream-soft); }
